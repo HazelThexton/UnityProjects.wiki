@@ -1,8 +1,12 @@
 Game Design Journal
 
+***
+
 Playtest 1: Arborarchy
 
 Design Question: Does the gun reforestation mechanic create a cathartic, soothing experience?
+
+***
 
 Survey:
 1. Does the experience feel more humorous(1) or calming(10)? Rate from 1-10.
