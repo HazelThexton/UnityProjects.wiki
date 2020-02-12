@@ -19,4 +19,4 @@ Survey:
 * Try different sounds
 
 3. What other stressful mechanics would you add?
-Red screen, scary creatures, movement changes, gradual volume increase
+* Red screen, scary creatures, movement changes, gradual volume increase
